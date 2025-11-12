@@ -1,0 +1,71 @@
+@media (max-width: 600px) {
+    #navbar {
+      display: flex;
+      flex-direction: column;
+    }
+
+    #navbar img {
+      margin-right: 60px;
+      margin-bottom: 20px;
+    }
+    #navbar .navigation ul{
+      margin-left: 70px;
+    }
+
+    header .content h1 {
+      font-size: 16px;
+      
+    }
+
+    header .content p {
+      font-size: 14px;
+    }
+
+    
+    #about .about-content {
+      flex-direction: column;
+    }
+
+
+    #about img {
+      display: none;
+    }
+
+    #offers {
+      height: auto;
+      padding: 30px 10px;
+    }
+
+    #offers .offers-items {
+      flex-direction: column;
+    }
+     #menu .menu-items{
+      display: flex;
+      flex-direction: column;
+     }
+
+    #menu .menu-items .menu-item {
+      margin: 20px 10px;
+    }
+
+    #daytime .daytime-items {
+      display: block;
+      height: auto;
+      padding: 30px 0;
+    }
+
+    #daytime .daytime-items .daytime-item {
+      margin-top: 20px;
+    }
+    .contact-content{
+      display: flex;
+      flex-direction: column;
+    }
+
+    #contact .contact-info,
+    form {
+      width: 80%;
+    }
+
+  }
+
